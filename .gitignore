@@ -1,0 +1,13 @@
+.env
+*.env.local
+pack-*.txt
+out-*.txt
+.pack.tmp.*
+.cache/
+*.img
+*.zip
+*.tar
+*.tar.*
+*.apk
+*.bin
+*.log
